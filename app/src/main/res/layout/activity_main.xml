@@ -16,12 +16,6 @@
         android:textSize="20sp"
         android:gravity="center"
         android:format="예약에 걸린 시간: %s"/>
-    <Button
-        android:id="@+id/btn_start"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="10dp"
-        android:text="예약 시작"/>
     <RadioGroup
         android:id="@+id/rg"
         android:layout_width="wrap_content"
@@ -39,10 +33,12 @@
             android:text="시간 설정"/>
     </RadioGroup>
         <FrameLayout
+            android:id="@+id/framelayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content">
-            <CalendarView
+            <DatePicker
                 android:id="@+id/calendar"
+                android:datePickerMode="calendar"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"/>
             <TimePicker
@@ -56,17 +52,12 @@
         android:layout_gravity="bottom"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
-        <Button
-            android:id="@+id/btn_done"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginRight="20dp"
-            android:text="예약 완료"/>
         <TextView
             android:id="@+id/text_result"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="15sp"/>
+            android:textSize="15sp"
+            android:text="예약결과"/>
     </LinearLayout>
 
 </LinearLayout>
